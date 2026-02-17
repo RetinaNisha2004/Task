@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Event</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Georgia, serif;
+    }
+
+    body {
+      background: #faf7f3;
+      color: #222;
+      padding-top: 90px; 
+    }
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 90px;
+      background: #faf7f3;
+      z-index: 1000;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 100px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f05a28;
+    }
+
+    .nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      color: #f05a28;
+    }
+
+    .header .phone {
+      font-size: 14px;
+      color: #333;
+    }
+
+    .header .phone i {
+      color: #f05a28;
+      margin-right: 6px;
+    }
+
+    /* ================= BOOKING CONTENT (UNCHANGED) ================= */
+    .booking {
+      display: flex;
+      justify-content: space-between;
+      padding: 80px 100px;
+    }
+
+    .left {
+      width: 60%;
+    }
+
+    .left h1 {
+      font-size: 64px;
+      font-weight: 500;
+      margin-bottom: 30px;
+    }
+
+    .desc {
+      font-size: 15px;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 60px;
+    }
+
+    .form .row {
+      display: flex;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .field {
+      flex: 1;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .field input {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #ddd;
+      background: transparent;
+      padding: 8px 0;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .field.full {
+      width: 100%;
+    }
+
+    .right {
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .contact h3 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #f05a28;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .contact span {
+      color: #f05a28;
+    }
+
+    .btn {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: #f05a28;
+      color: #fff;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 40px 100px;
+      font-size: 14px;
+    }
+
+    .social a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== FIXED HEADER (NEW) ===== -->
+  <header class="header">
+    <div class="logo">Happy<span> Agency</span></div>
+
+    <nav class="nav">
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Preparation.html">Preparation</a>
+      <a href="Catering.html">Catering</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Book.html">Book</a>
+    </nav>
+
+    <div class="phone">
+      <i class="fa-solid fa-phone"></i> +1234 5678 901
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="booking">
+
+    <div class="left">
+      <h1>Book Your<br>Event</h1>
+
+      <p class="desc">
+        Dear guests of the websites and future married ones.<br>
+        Please fill the form to submit a booking.<br>
+        We will call you as soon as we can.
+      </p>
+
+      <form class="form">
+        <div class="row">
+          <div class="field">
+            <label>Full Name</label>
+            <input type="text" placeholder="John Appleseed">
+          </div>
+
+          <div class="field">
+            <label>Mobile Number</label>
+            <input type="text" placeholder="+1 234 567 89 00">
+          </div>
+
+          <div class="field">
+            <label>Email</label>
+            <input type="email" placeholder="youremail@gmail.com">
+          </div>
+        </div>
+
+        <div class="field full">
+          <label>Describe your vision of the wedding</label>
+          <input type="text" placeholder="Say something nice">
+        </div>
+      </form>
+    </div>
+
+    <div class="right">
+      <div class="contact">
+        <h3>
+          <i class="fa-solid fa-phone"></i>
+          +1234 5678 901
+        </h3>
+
+        <p>
+          For any questions, please call our wedding manager
+          <span>Maria</span>.
+        </p>
+      </div>
+
+      <button class="btn">Book Event →</button>
+    </div>
+
+  </section>
+
+  <footer>
+    <div class="logo">Happy<span> Agency</span></div>
+    <div class="social">
+      <a href="#">Telegram</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wedding Gallery</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background: #fff;
+}
+
+.hero {
+  position: relative;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.location {
+  margin-top: 6px;
+  color: orange;
+  font-size: 14px;
+}
+
+.dots {
+  margin-top: 12px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 4px;
+}
+
+.dots .active {
+  background: orange;
+}
+
+.nav-btn {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.left {
+  left: 40px;
+}
+
+.right {
+  right: 40px;
+}
+
+.image-wrapper {
+  width: 50%;
+  margin: auto;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 600px;
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+
+    <div class="nav-btn left">&#8592;</div>
+
+    <div class="hero-content">
+      <h1>ROMANA & MARCUS</h1>
+      <p class="location">Seattle, WA</p>
+
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <div class="nav-btn right">&#8594;</div>
+
+  </section>
+
+  <div class="image-wrapper">
+    <img src="image8.webp" alt="Wedding Couple">
+  </div>
+
+</body>
+</html> 
+
+
+
+

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catering Section</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #333;
+      font-family: "Georgia", serif;
+      padding-top: 90px; /* 🔥 header height */
+    }
+
+    /* ===== FIXED HEADER ===== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #ffffff;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 60px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #e45d25;
+    }
+
+    .nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+    }
+
+    .nav a:hover {
+      color: #e45d25;
+    }
+
+    .phone {
+      font-size: 14px;
+    }
+
+    .phone i {
+      color: red;
+      margin-right: 4px;
+    }
+
+    /* ===== CATERING SECTION ===== */
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 60px;
+      padding: 80px 10%;
+      min-height: 100vh;
+    }
+
+    .about-image {
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 2px;
+    }
+
+    .about-content {
+      flex: 1;
+      max-width: 500px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .decor {
+      margin-bottom: 50px;
+      color: orange;
+      font-size: 70px;
+    }
+
+    .about-content h2 {
+      font-size: 56px;
+      margin-bottom: 25px;
+      font-weight: 400;
+      color: #1a1a1a;
+    }
+
+    .about-content p {
+      font-family: "Helvetica", "Arial", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 20px;
+      max-width: 450px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background-color: #e45d25;
+      color: #fff;
+      padding: 14px 35px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-family: sans-serif;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: opacity 0.3s;
+    }
+
+    .cta-button:hover {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 900px) {
+      .about {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+      }
+
+      .about-content h2 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo">
+      Happy<span> Agency</span>
+    </div>
+
+    <nav class="nav">
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Preparation.html">Preparation</a>
+      <a href="Catering.html">Catering</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Book.html">Book</a>
+    </nav>
+
+    <div class="phone">
+      <i class="fa-solid fa-phone"></i> +1234 5678 901
+    </div>
+  </header>
+
+  <!-- ===== CATERING ===== -->
+  <section class="about">
+    <div class="about-image">
+      <img src="image6.jpg" alt="Charcuterie Catering Spread">
+    </div>
+
+    <div class="about-content">
+      <div class="decor">
+        <i class="fa-solid fa-hand-holding-heart"></i>
+      </div>
+
+      <h2>Catering</h2>
+      
+      <p>
+        Knight Rider, a shadowy flight into the dangerous world of a man who does not exist. 
+        Michael Knight, a young loner on a crusade to champion the cause of the innocent.
+      </p>
+
+      <p>
+        The helpless in a world of criminals who operate above the law.
+      </p>
+
+      <a href="image.png" class="cta-button">See Menu</a>
+    </div>
+  </section>
+
+</body>
+</html> 

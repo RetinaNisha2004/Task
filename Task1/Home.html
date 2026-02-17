@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wedding Website</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Georgia", serif;
+    }
+
+    body {
+      background-color: #f8f6f3;
+      color: #222;
+      padding-top: 90px; 
+    }
+
+    .header {
+      position: fixed;  
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: #f8f6f3;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 60px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f05a28;
+    }
+
+    .nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+    }
+
+    .nav a:hover {
+      color: #f05a28;
+    }
+
+    .phone {
+      font-size: 14px;
+    }
+
+    i {
+      color: red;
+      font-size: 14px;
+      margin-right: 4px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px;
+      gap: 50px;
+      min-height: 100vh;
+    }
+
+    .hero-content {
+      width: 50%;
+    }
+
+    .hero-content h1 {
+      font-size: 56px;
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    .hero-content h1 span {
+      color: #f05a28;
+    }
+
+    .hero-content p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 15px;
+      max-width: 420px;
+    }
+
+    .hero-image {
+      width: 50%;
+      position: relative;
+    }
+
+    
+    .hero-image img {
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    .cta-btn {
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #f05a28;
+      color: white;
+      border: none;
+      padding: 20px 30px;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo">
+      Happy<span> Agency</span>
+    </div>
+
+    <nav class="nav">
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Preparation.html">Preparation</a>
+      <a href="Catering.html">Catering</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Book.html">Book</a>
+    </nav>
+
+    <div class="phone">
+      <i class="fa-solid fa-phone"></i> +1234 5678 901
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        <span>Unforgettable</span> Moments<br>
+        Captured for Life
+      </h1>
+
+      <p>
+        If wandered relation no surprise of screened doubtful.
+        Overcame no insisted ye of.
+      </p>
+
+      <p>
+        Might am order hours on found. Or dissimilar companions friendship
+        impossible at diminution. Did yourself carriage learning.
+      </p>
+    </div>
+
+    <div class="hero-image">
+      <img src="image1.jpg" alt="Wedding Rings">
+      <a href="Book.html">
+        <button class="cta-btn">Book Event ↓</button>
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>
+
